@@ -5,11 +5,18 @@ layout: default
   <div class="post-hero">
     <div class="article-tag">{{ page.category }}</div>
     <h1>{{ page.title }}</h1>
-    <p class="post-meta">{{ page.date | date: "%B %d, %Y" }} · {{ page.read_time | default: "5" }} min read</p>
+    <p class="post-meta">
+      {{ page.date | date: '%B %d, %Y' }} · {{ page.read_time | default: '5' }} min read
+    </p>
   </div>
 
   <div class="post-body">
     {{ content }}
+    {% if page.original_url %}
+      <p class="post-meta">
+        Originally published in <a href="{{ page.original_url }}" target="_blank">FinOps Cash Flow</a>.
+      </p>
+    {% endif %}
   </div>
 
   <div class="post-footer">

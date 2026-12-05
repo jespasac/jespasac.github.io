@@ -1,10 +1,20 @@
-<nav><div class="w">
-  <a href="{{ '/' | relative_url }}" style="color:#14202e"><b>Jordi Espasa</b></a>
-  <span>
-    <a href="{{ '/#results' | relative_url }}">Results</a>
-    {% if site.show_writing %}<a href="{{ '/writing/' | relative_url }}" {% if page.layout == 'post' or page.url == '/writing/' %}class="active"{% endif %}>Writing</a>{% endif %}
-    <a href="{{ '/#speaking' | relative_url }}">Speaking</a>
-    <a href="{{ '/#experience' | relative_url }}">Experience</a>
-    <a href="{{ '/#contact' | relative_url }}">Contact</a>
-  </span>
-</div></nav>
+<nav>
+  <div class="w">
+    <a href="{{ '/' | relative_url }}" style="color:#14202e"><b>Jordi Espasa</b></a>
+    <span>
+      <a href="{{ '/#results' | relative_url }}">Results</a>
+      {% if site.show_writing -%}
+        <a
+          href="{{ '/writing/' | relative_url }}"
+          {% if page.layout == 'post' or page.url == '/writing/' %}
+            class="active"
+          {% endif %}
+          >Writing</a
+        >
+      {%- endif %}
+      <a href="{{ '/#speaking' | relative_url }}">Speaking</a>
+      <a href="{{ '/#experience' | relative_url }}">Experience</a>
+      <a href="{{ '/#contact' | relative_url }}">Contact</a>
+    </span>
+  </div>
+</nav>

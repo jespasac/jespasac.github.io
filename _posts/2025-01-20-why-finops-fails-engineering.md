@@ -1,5 +1,6 @@
 ---
 layout: post
+published: false
 title: "Why FinOps Fails When It Stays in Engineering"
 category: "Cloud Economics"
 date: 2025-01-20

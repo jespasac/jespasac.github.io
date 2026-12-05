@@ -9,8 +9,7 @@ url: "https://jespasac.github.io"
 permalink: /writing/:slug/
 
 # Writing section on the home page and in the menu.
-# Switch to true once the re:Invent piece is published.
-show_writing: false
+show_writing: true
 
 markdown: kramdown
 highlighter: rouge

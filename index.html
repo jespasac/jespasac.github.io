@@ -30,9 +30,9 @@ layout: default
   <section class="writing-preview" id="writing">
     <h2>Writing</h2>
     <div class="articles-grid">
-      {% assign posts = site.posts | limit: 3 %}
+      {% assign posts = site.posts %}
       {% if posts.size > 0 %}
-        {% for post in posts %}
+        {% for post in posts limit: 3 %}
           <a href="{{ post.url | relative_url }}" class="article-card">
             <div class="article-tag">{{ post.category }}</div>
             <h3>{{ post.title }}</h3>
